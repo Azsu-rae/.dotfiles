@@ -1,9 +1,12 @@
 
-colorscheme habamax
+colorscheme industry
+syntax on
+
+set mouse=a
 
 set textwidth=90
 set wildignorecase
-set path+=**
+set path+=**,**/.assets-src/**
 
 set timeout           " Time out on mapping sequences
 set ttimeout          " Time out on terminal key code sequences
@@ -30,8 +33,6 @@ set incsearch
 
 set belloff=all
 set termguicolors
-
-" let mapleader = " "
 
 nnoremap <S-ScrollWheelUp> 3zh
 nnoremap <S-ScrollWheelDown> 3zl
